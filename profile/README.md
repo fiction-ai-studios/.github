@@ -10,9 +10,9 @@
 
 ---
 
-Fiction AI was a research company based at **Bilkent Teknokent, Ankara, Türkiye**, working on practical AI applications across speech, language, and multimedia.
+Fiction AI was a research company based at **Bilkent Cyberpark, Ankara, Türkiye**, working on practical AI applications across speech, language, and multimedia.
 
-The company wound down in **May 2026**. The projects below are preserved here as a public archive — readable, but no longer maintained.
+Founded in **August 2025** and officially registered in **December 2025**, the company wound down in **May 2026**. The projects below are preserved here as a public archive — readable, but no longer maintained.
 
 ## Projects
 
@@ -37,4 +37,4 @@ The company wound down in **May 2026**. The projects below are preserved here as
 
 ---
 
-<sub>Fiction AI · Bilkent Teknokent, Ankara · Archived May 2026</sub>
+<sub>Fiction AI · Bilkent Cyberpark, Ankara · Aug 2025 – May 2026</sub>
